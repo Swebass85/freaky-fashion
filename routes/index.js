@@ -19,7 +19,7 @@ router.get("/administration", (req, res) => {
 });
 
 router.get("/checkout", (req, res) => {
-  res.render("checout");
+  res.render("checkout");
 });
 
 router.get("/product", (req, res) => {
