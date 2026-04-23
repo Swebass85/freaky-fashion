@@ -14,6 +14,18 @@ router.get("/addNewProduct", (req, res) => {
   res.render("addNewProduct");
 });
 
+router.get("/administration", (req, res) => {
+  res.render("administration");
+});
+
+router.get("/checkout", (req, res) => {
+  res.render("checout");
+});
+
+router.get("/product", (req, res) => {
+  res.render("product");
+});
+
 //Link to other pages/
 router.get("/", (req, res) => {
   db.all("SELECT * FROM products", [], (err, rows) => {
