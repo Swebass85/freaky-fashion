@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Checkout</title>
+  </head>
+  <body class="checkout-page">
+    <main class="main">
+      <div class="site-header">
+        <div class="logotype">
+          <img
+            src="https://placehold.co/600x150?text=LOGOTYP"
+            alt="Freaky Fashion logotyp"
+          />
+        </div>
+        <div class="sh-menu-items">
+          <input
+            type="text"
+            placeholder="🔍 Sök produkt"
+            aria-label="Sök produkt"
+          />
+          <div class="sh-icons">
+            <img src="icons/heart-fill.svg" alt="Önskelista" />
+            <img src="icons/shopping-basket.svg" alt="Varukorg" />
+          </div>
+        </div>
+      </div>
+
+      <nav class="sh-navbar" aria-label="Huvudnavigation">
+        <ul>
+          <li><a href="#">Nyheter</a></li>
+          <li><a href="#">Bästsäljare</a></li>
+          <li><a href="#">Kvinnor</a></li>
+          <li><a href="#">Män</a></li>
+        </ul>
+      </nav>
+
+      <div class="kassa-main">
+        <h1>Kassan</h1>
+
+        <table class="checkout-table">
+          <thead>
+            <tr class="layer1">
+              <th scope="col">Produkt</th>
+              <th scope="col">Antal</th>
+              <th scope="col">Pris</th>
+              <th scope="col">Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="layer2">
+              <td>Svart T-shirt</td>
+              <td>1</td>
+              <td>199 kr</td>
+              <td>199 kr</td>
+            </tr>
+            <tr class="layer3">
+              <td>Svart T-shirt</td>
+              <td>2</td>
+              <td>199 kr</td>
+              <td>398 kr</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="customer-checkout">
+          <div class="en-x-svart-tshirt">
+            <div class="prod-pris">
+              <h2>1 x Svart T-shirt</h2>
+              <h2>199 SEK</h2>
+            </div>
+            <p>199 SEK</p>
+          </div>
+
+          <div class="två-x-svart-tshirt">
+            <div class="prod-pris">
+              <h2>2 x Svart T-shirt</h2>
+              <h2>398 SEK</h2>
+            </div>
+            <p>199 SEK</p>
+          </div>
+        </div>
+
+        <h2>Kunduppgifter</h2>
+
+        <div class="namnuppgifter">
+          <div class="styling">
+            <label for="fornamn">Förnamn</label>
+            <input id="fornamn" type="text" />
+          </div>
+          <div class="styling">
+            <label for="efternamn">Efternamn</label>
+            <input id="efternamn" type="text" />
+          </div>
+          <div class="styling">
+            <label for="epost">E-post</label>
+            <input id="epost" type="email" />
+          </div>
+        </div>
+
+        <fieldset class="divider">
+          <legend>Adress</legend>
+          <div class="kunduppgifter">
+            <label for="gata">Gata</label>
+            <input type="text" id="gata" />
+            <label for="postnummer">Postnummer</label>
+            <input type="text" id="postnummer" />
+            <label for="stad">Stad</label>
+            <input type="text" id="stad" />
+          </div>
+        </fieldset>
+
+        <div class="newsletter">
+          <input type="checkbox" id="newsletter" />
+          <label for="newsletter">Jag vill ta emot nyhetsbrev</label>
+        </div>
+
+        <button type="submit" class="buy">Köp</button>
+      </div>
+    </main>
+
+    <ul class="services-items">
+      <li>
+        <img src="icons/globe.svg" alt="Free shipping icon" />
+        Gratis frakt och returer
+      </li>
+      <li>
+        <img src="icons/airplane.svg" alt="Express delivery icon" />
+        Expressfrakt
+      </li>
+      <li>
+        <img src="icons/shield.svg" alt="Safe payments icon" />
+        Säkra betalningar
+      </li>
+      <li>
+        <img src="icons/smile-emoji.svg" alt="News every day icon" />
+        Nyheter varje dag
+      </li>
+    </ul>
+
+    <footer>
+      <div class="accordion">
+        <div class="accordion-container">
+          <div class="accordion-item">
+            <input type="checkbox" id="item-1" />
+            <label for="item-1" class="accordion-header">Shopping</label>
+            <div class="accordion-content">
+              <ul>
+                <li><a href="#">Vinterjackor</a></li>
+                <li><a href="#">Pufferjackor</a></li>
+                <li><a href="#">Kappa</a></li>
+                <li><a href="#">Trenchcoats</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <input type="checkbox" id="item-2" aria-label="Visa Mina Sidor" />
+            <label for="item-2" class="accordion-header">Mina Sidor</label>
+            <div class="accordion-content">
+              <ul>
+                <li><a href="#">Orderhistorik</a></li>
+                <li><a href="#">Adressbok</a></li>
+                <li><a href="#">Sparade kort</a></li>
+                <li><a href="#">Personuppgifter</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <input type="checkbox" id="item-3" aria-label="Visa kundtjänst" />
+            <label for="item-3" class="accordion-header">Kundtjänst</label>
+            <div class="accordion-content">
+              <ul>
+                <li><a href="#">Vanliga frågor</a></li>
+                <li><a href="#">Retur & reklamation</a></li>
+                <li><a href="#">Kontakta oss</a></li>
+                <li><a href="#">Storleksguide</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p>© Freaky Fashion 2026</p>
+    </footer>
+  </body>
+</html>

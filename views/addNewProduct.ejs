@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+    <title>Ny produkt</title>
+  </head>
+  <body class="new-product-page">
+    <header class="administration-banner">
+      <h1>Administration</h1>
+    </header>
+    <main class="main-content">
+      <aside class="administration-sidebar">
+        <h3>Produkter</h3>
+      </aside>
+      <div class="administration-main">
+        <div class="product-items">
+          <h1>Ny produkt</h1>
+        </div>
+        <div class="input">
+          <label for="product-name">Namn</label>
+          <input id="prod-name" type="text" placeholder="Ange namn" />
+        </div>
+        <div class="input">
+          <label for="beskrivning">Beskrivning</label>
+          <textarea
+            id="beskrivning"
+            placeholder="Ange beskrivning"
+            maxlength="50"
+          ></textarea>
+        </div>
+        <div class="input">
+          <p>Bild</p>
+          <label for="bild" class="upload-btn">Välj fil</label>
+          <input type="file" id="pic-selector" accept="image/*" hidden />
+        </div>
+        <div class="input">
+          <label for="np-sku">SKU</label>
+          <input id="np-sku" type="text" placeholder="Ange SKU" />
+        </div>
+        <div class="input">
+          <label for="np-pris">Pris</label>
+          <input id="np-pris" type="number" placeholder="Ange pris" />
+        </div>
+        <div class="input">
+          <label for="np-publiseringsdatum">Publiseringsdatum</label>
+          <input id="np-publiseringsdatum" type="date" name="booking-date" />
+        </div>
+        <div class="kategorier-group">
+          <fieldset>
+            <legend>Kategorier</legend>
+            <div class="kategorier-check">
+              <input type="checkbox" name="terms" />
+              <span>T-shirts</span>
+            </div>
+            <div class="kategorier-check">
+              <input type="checkbox" name="terms" />
+              <span>Sommar</span>
+            </div>
+            <div class="kategorier-check">
+              <input type="checkbox" name="terms" />
+              <span>Byxor</span>
+            </div>
+            <div class="kategorier-check">
+              <input type="checkbox" name="terms" />
+              <span>Skor</span>
+            </div>
+          </fieldset>
+        </div>
+        <button id="add-product">Lägg till</button>
+      </div>
+    </main>
+  </body>
+</html>

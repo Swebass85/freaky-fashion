@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>
+      Freaky Fashion
+    </title>
+      <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32px.png">
+  </head>
+<body>
+  <div class="landing-page">
+    <header>
+      <div class="sh-header-nav">
+        <div class="logotype">
+          <a href="/" alt="home">
+            <img
+            src="/images/logo-mobile.webp"
+            aria-label="Freaky Fashion logotyp"
+            />
+          </a>
+        </div> <!-- /logotype -->
+        <div class="input-icons">
+          <input
+            type="text"
+            placeholder="🔍 Sök produkt"
+            aria-label="Sök produkt"
+            class= "sh-header-searchbar"
+          />
+          <div class="sh-icons">
+            <a href="#">
+              <img src="icons/heart.svg" aria-label="Mina favoriter" /></a>
+              <a href="#">
+                <img src="icons/shopping-basket.svg" aria-label="Varukorgen" />
+              </a>
+              <a href="#">
+                <img src="icons/log-in.svg" aria-label="login" />
+              </a>
+            </div>
+        </div> <!-- /sh-icons -->
+      </div><!-- sh-header-nav -->
+      
+      
+      
+      <nav class="sh-navbar" aria-label="Huvudnavigation">
+        <ul>
+          <li><a href="#">Nyheter</a></li>
+          <li><a href="#">Bästsäljare</a></li>
+          <li><a href="#">Dam</a></li>
+          <li><a href="#">Herr</a></li>
+        </ul>
+      </nav> <!-- sh-navbar -->
+    </header>
+      
+      
+      
+      <!-- HERO / BODY SECTION -->
+      <div class="hero-page">
+        <div class="hero-video">
+        <video autoplay muted loop playsinline
+          src="/images/Tidslinje 1.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+        <div class="hero-text-items">
+          <h1 class="hero-text-header">SOMMARENS <span class="hero-text-nyheter">NYHETER</span>
+            
+            <h1>SNART I EN BUTIK NÄRA DIG</h1>
+          <div class="hero-text-teaser">
+            <h1>HITTA DIN BUTIK</h1>
+          </div>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas
+            facilisis ssapien et ligula convallis faucibus.s sEtiam ssuscipist
+            rhoncus sodaslses. Nunc et porttitor turpis, elementum finsibus torstor.
+            In hac habitassse platea dictumst.
+          </p>
+        </div><!-- /hero-text-items -->
+      </div><!-- /hero-page -->
+
+      <main class="page-content">
+      
+        <div class="spots">
+          <a href="#"><div class="spot">
+            <h1 class="text">DAM</h1>
+            <img src="\images\Women\spots-women.webp" alt="Damer" />
+            </div>
+          </a>
+          
+          <a href="#"><div class="spot">
+            <h1 class="text">HERR</h1>
+            <img src="images\Men\spots-men.webp" alt="Herrar" />
+            </div>
+          </a>
+          
+        <a href="#"><div class="spot">
+            <h1 class="text">BARN</h1>
+            <img src="\images\kids\spots-kids.webp" alt="Barn" />
+            </div>
+          </a>
+        </div><!-- /spots -->
+        
+        <div class="sb-nyheter">
+          <% products.forEach(product => { %>
+          <div class="sb-info">
+              <div class="sb-image">
+                <img 
+                  class="sb-img-front"
+                  src="<%= product.imageFront %>" 
+                  alt="<%= product.color %> <%= product.name %> från <%= product.brand %>"
+                  href="http://localhost:5500/product-details.html">/>
+                  
+                  <!-- Hover image -->
+                  <img 
+                  class="sb-img-back"
+                  src="<%= product.imageBack %>" 
+                  alt="<%= product.name %> alternate view" 
+                  />
+                  
+                  <span class="sb-info-icon">Nyhet</span>
+                  <span class="sb-heart-icon" aria-label="Lägg till i favoriter">
+                  <img src="icons/heart.svg" alt="heart icon" />
+                  </span>
+            </div> <!-- /sb-image -->
+
+            <div class="sb-product-info">
+              <div class="sb-product-header">
+                <h3><%= product.color %> <%= product.name %></h3>
+                <h3><%= product.price %> SEK</h3>
+              </div> <!-- sb-product-header -->
+              <p><%= product.brand %></p>
+            </div><!-- sb-product-info -->
+          </div><!-- /sb-info -->
+          <% }) %>
+        </div><!-- /sb-nyheter -->
+            
+          
+
+        <!-- FEATURE BANNER (icons row) -->
+        <ul class="services-items">
+          <li>
+            <img src="icons/globe.svg" alt="Free shipping icon" />
+            Gratis frakt och returer
+          </li>
+          <li>
+            <img src="/icons/airplane.svg" alt="Express delivery icon" />
+            Expressfrakt
+          </li>
+          <li>
+            <img src="icons/shield.svg" alt="Safe payments icon" />
+            Säkra betalningar
+          </li>
+          <li>
+            <img src="icons/smile-emoji.svg" alt="News every day icon" />
+            Nyheter varje dag
+          </li>
+        </ul>
+      </main>
+    </div> <!-- /landing-page -->  
+    
+
+    <footer>
+      <!-- ACCORDION (shopping, my pages, customer service) -->
+
+      <div class="accordion">
+        <!-- Shopping -->
+        <div class="accordion-container">
+          <div class="accordion-item">
+            <input type="checkbox" id="item-1" />
+            <label for="item-1" class="accordion-header">Shopping</label>
+            <div class="accordion-content">
+              <ul>
+                <li><a href="#">Vinterjackor</a></li>
+                <li><a href="#">Pufferjackor</a></li>
+                <li><a href="#">Kappa</a></li>
+                <li><a href="#">Trenchcoats</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Mina Sidor -->
+          <div class="accordion-item">
+            <input type="checkbox" id="item-2" aria-label="Visa Mina Sidor" />
+            <label for="item-2" class="accordion-header">Mina Sidor</label>
+            <div class="accordion-content">
+              <ul>
+                <li><a href="#">Orderhistorik</a></li>
+                <li><a href="#">Adressbok</a></li>
+                <li><a href="#">Sparade kort</a></li>
+                <li><a href="#">Personuppgifter</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Kundtjänst -->
+          <div class="accordion-item">
+            <input type="checkbox" id="item-3" aria-label="Visa kundtjänst" />
+            <label for="item-3" class="accordion-header">Kundtjänst</label>
+            <div class="accordion-content">
+              <ul>
+                <li><a href="#">Vanliga frågor</a></li>
+                <li><a href="#">Retur & reklamation</a></li>
+                <li><a href="#">Kontakta oss</a></li>
+                <li><a href="#">Storleksguide</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p>© Freaky Fashion 2026</p>
+    </footer>
+  </body>
+</html>
+
