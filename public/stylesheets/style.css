@@ -222,6 +222,12 @@ a {
   width: 100%;
 }
 
+#results {
+  position: absolute;
+  top: 100%;
+  width: 100%;
+}
+
 .hero-text-items {
   display: flex;
   flex-direction: column;
